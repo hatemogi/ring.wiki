@@ -1,1 +1,0 @@
-* [Clojure Web Server Benchmarks](https://github.com/ptaoussanis/clojure-web-server-benchmarks)
